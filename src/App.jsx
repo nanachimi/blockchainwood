@@ -12,6 +12,7 @@ import { UsinePage } from "./pages/UsinePage";
 import { TaxesPage } from "./pages/TaxesPage";
 import { BlockchainPage } from "./pages/BlockchainPage";
 import { EventLogPage } from "./pages/EventLogPage";
+import { ArchitecturePage } from "./pages/ArchitecturePage";
 
 const NAV = [
   { id: "dashboard", label: "Dashboard", icon: "◎" },
@@ -22,6 +23,7 @@ const NAV = [
   { id: "taxes", label: "Fiscalité", icon: "💰" },
   { id: "blockchain", label: "Blockchain", icon: "⛓" },
   { id: "events", label: "Sync & Events", icon: "⚡" },
+  { id: "architecture", label: "Architecture", icon: "⬡" },
 ];
 
 export default function App() {
@@ -205,6 +207,8 @@ export default function App() {
         return <BlockchainPage state={state} />;
       case "events":
         return <EventLogPage state={state} dispatch={dispatch} />;
+      case "architecture":
+        return <ArchitecturePage />;
       default:
         return <DashboardPage state={state} />;
     }

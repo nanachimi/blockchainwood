@@ -1,0 +1,18 @@
+export const initialState = {
+  arbres: [],
+  abattages: [],
+  grumes: [],
+  transports: [],
+  checkpoints: [],
+  entreesUsine: [],
+  colisDebites: [],
+  exports: [],
+  eventLog: [],
+  blockchain: [],
+  syncQueue: [],
+  syncedCount: 0,
+  isOnline: false,
+  networkEnabled: false,
+  citesConsumed: 0,
+  taxes: [],
+};
